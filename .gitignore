@@ -1,0 +1,18 @@
+# 数据包与图像不进入 Git 历史，通过 Releases 分发
+*.zip
+*.7z
+*.tar.gz
+images/
+TenCrop_Dataset_Final/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

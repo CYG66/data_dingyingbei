@@ -1,0 +1,19 @@
+﻿check,item,result,evidence
+V01,十个类别目录存在且图片数与标注一致,PASS,"{'C01': 2, 'C02': 148, 'C03': 144, 'C04': 150, 'C05': 393, 'C06': 150, 'C07': 147, 'C08': 154, 'C09': 152, 'C10': 139}"
+V02,全部图像存在、可解码、尺寸一致、SHA-256 与标注一致,PASS,0 problems []
+V03,manifest.sha256 覆盖全部图像且哈希正确,PASS,"1594 entries, missing 0, bad 0"
+V04,划分总计等于标注总数，label 与 crop_id 一致,PASS,"{'train': 1144, 'val': 239, 'test': 196} sum=1579 total=1579"
+V05,无精确重复、无同组跨划分、无跨划分近重复,PASS,dup_sha=0 group_cross=0 near_cross=0 test_from_new=0
+V06,阶段词表合法、苗期均有证据、健康标签未被虚构,PASS,"stages=['BULB_SPROUT', 'CUTTING', 'ROOTED_CUTTING', 'SEEDLING', 'SEED_GERMINATION', 'UNKNOWN'] seedling_no_evidence=0 health={'UNKNOWN'}"
+V07,C01/C07/C08/C10 身份口径正确，C07 不冒认品种,PASS,C07 cultivars={'UNKNOWN'}; C08 species=7; C10 species=4
+V08,包内图像均有再分发依据、无 ND、需署名者有署名,PASS,no_redist=0 nd=0 attr_missing=0
+V09,未入库图像保留元数据与许可状态,PASS,145 excluded rows in licenses.csv
+V10,逐图对账闭合：1373/257/94 → 1321/245/13 → 1579,PASS,1373/257/94; included=1579; total=1579
+V11,逐作物统计与标注表一致,PASS,10 rows
+V12,V1.0 冻结文件 2970 个未改动,PASS,entries=2970 changed=0 missing=0
+V13,图像宽高与来源元数据一致（无来源尺寸的 13 张以实测值记录）,PASS,"0 mismatches among 1566 comparable, 13 without source dims"
+V14,来源与阶段分布可解释，无来源不明图像,PASS,"{('V1.1_POOL_RESEARCH', 'UNKNOWN'): 1321, ('V2_C05_MAIZE', 'SEEDLING'): 245, ('V2_MULTICROP_VERIFIED', 'BULB_SPROUT'): 4, ('V2_MULTICROP_VERIFIED', 'CUTTING'): 1, ('V2_MULTICROP_VERIFIED', 'ROOTED_CUTTING'): 1, ('V2_MULTICROP_VERIFIED', 'SEEDLING'): 6, ('V2_MULTICROP_VERIFIED', 'SEED_GERMINATION'): 1}"
+V15,交付文件齐全,PASS,README/annotations/licenses/splits/manifest
+V16,"许可统计三层闭合（139 可商用 / 249 SA / 1,191 非商业）",PASS,"{'NO': 1191, 'YES_SHAREALIKE': 249, 'YES': 139} total=1579"
+V17,包内无 UNVERIFIED / NOT_VERIFIABLE 许可,PASS,"bad=0; verification={'MEDIA_OBJECT_RECORD': 1316, 'PUBLISHER_CONFIRMED_CC_BY_SA': 245, 'PHOTO_API_MATCH': 13, 'OCCURRENCE_LEVEL_MATCH': 5}"
+V18,C05 发布方确认 CC BY-SA；13 张照片级核实并标注身份等级,PASS,"C05=245; MC=13 grades={'CASUAL': 9, 'NEEDS_ID': 4}"

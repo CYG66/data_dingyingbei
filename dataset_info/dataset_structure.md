@@ -1,16 +1,16 @@
 # 数据包结构说明
 
-ZIP 解压后得到单一顶层目录 `TenCrop_Dataset_Final/`。
+ZIP 解压后得到单一顶层目录 `TenCrop_Dataset_v1.0.1/`。
 
 ```
 TenCrop_Dataset_Final/
 ├── README.md                  数据集说明
 ├── LICENSE_NOTICE.md          许可与署名声明
 ├── RELEASE_NOTES.md           版本说明
-├── annotations.csv            逐图标注主表（1,579 行）
-├── licenses.csv               逐图许可索引（1,724 行，含未入库）
+├── annotations.csv            逐图标注主表（1,574 行）
+├── licenses.csv               逐图许可索引（1,724 行，含包外 150 条）
 ├── train.csv / val.csv / test.csv   划分清单（image_id 列表）
-├── manifest.sha256            包内文件 SHA-256（1,594 行）
+├── manifest.sha256            包内文件 SHA-256（1,605 行）
 ├── images/
 │   ├── C01/ … C10/            原图，按类别分目录
 ├── metadata/
@@ -46,10 +46,10 @@ TenCrop_Dataset_Final/
 | `scientific_name` | 学名 | 部分带命名人，聚合前需规范化 |
 | `taxon_rank` | 分类阶元 | species / genus / UNKNOWN |
 | `cultivar` | 品种 | 绝大多数为 UNKNOWN，C07 全为 UNKNOWN |
-| `growth_stage` | 生长阶段 | SEEDLING 251、BULB_SPROUT 4、CUTTING 1、ROOTED_CUTTING 1、SEED_GERMINATION 1、UNKNOWN 1,321 |
+| `growth_stage` | 生长阶段 | SEEDLING 251、BULB_SPROUT 4、CUTTING 1、ROOTED_CUTTING 1、SEED_GERMINATION 1、UNKNOWN 1,316 |
 | `stage_evidence` | 阶段判定依据 | 来源记录字段原文或"无阶段字段" |
 | `health_label` | 健康标签 | **全部 UNKNOWN**，无任何病害标注 |
-| `identity_status` | 植株身份状态 | OBSERVATION_LEVEL 1,334 / IDENTITY_UNKNOWN 245 |
+| `identity_status` | 植株身份状态 | OBSERVATION_LEVEL 1,329 / IDENTITY_UNKNOWN 245 |
 | `plant_group` | 分组键 | 划分隔离单位，同组不跨 train/test |
 | `source_dataset` / `source_record_id` / `source_url` | 来源追溯 | 可回溯到原始记录页 |
 | `sha256` / `dhash` | 原图哈希与感知哈希 | 用于去重与近重复审查 |

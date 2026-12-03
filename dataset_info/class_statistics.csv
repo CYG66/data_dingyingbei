@@ -1,11 +1,11 @@
-﻿crop_id,crop_name,images,seedling,stage_unknown,train,val,test,license_cc0,license_cc_by,license_sharealike,license_noncommercial,commercial_ok,excluded_license,excluded_quality,excluded_stage,excluded_source_audit,excluded_dup_or_integrity,excluded_total,exclusion_reasons
+crop_id,crop_name,images,seedling,stage_unknown,train,val,test,license_cc0,license_cc_by,license_sharealike,license_noncommercial,commercial_ok,excluded_license,excluded_quality,excluded_stage,excluded_source_audit,excluded_dup_or_integrity,excluded_total,exclusion_reasons
 C01,巴西人参,2,0,2,2,0,0,2,0,0,0,2,0,21,0,0,0,21,species_id_unverified:21
-C02,山苍子,148,0,148,103,23,22,3,4,3,141,7,0,2,0,0,0,2,reencode_failed: OSError: image file is truncated (50 bytes not processed):1; duplicate_non_representative:1
-C03,五指毛桃,144,0,144,103,22,19,4,3,1,136,8,3,3,0,0,0,6,LICENSE_NO_DERIVATIVE_OR_EVIDENCE_INSUFFICIENT:3; duplicate_non_representative:3
-C04,番薯,150,0,148,103,24,23,5,9,6,136,14,1,1,0,12,0,14,NOT_TARGET_STAGE:7; STAGE_UNCERTAIN:3; INVALID_IMAGE:2; LICENSE_NO_DERIVATIVE_OR_EVIDENCE_INSUFFICIENT:1; duplicate_non_representative:1
-C05,玉米,393,245,148,314,57,22,1,6,245,141,252,2,0,12,0,0,14,STAGE_NOT_CONFIRMED:12; LICENSE_NO_DERIVATIVE_OR_EVIDENCE_INSUFFICIENT:2
+C02,山苍子,148,0,148,103,23,22,3,4,0,141,7,0,2,0,0,0,2,reencode_failed: OSError: image file is truncated (50 bytes not processed):1; duplicate_non_representative:1
+C03,五指毛桃,144,0,144,103,22,19,4,3,1,136,7,3,3,0,0,0,6,LICENSE_NO_DERIVATIVE_OR_EVIDENCE_INSUFFICIENT:3; duplicate_non_representative:3
+C04,番薯,150,0,148,103,24,23,5,9,0,136,14,1,1,0,12,0,14,NOT_TARGET_STAGE:7; STAGE_UNCERTAIN:3; INVALID_IMAGE:2; LICENSE_NO_DERIVATIVE_OR_EVIDENCE_INSUFFICIENT:1; duplicate_non_representative:1
+C05,玉米,393,245,148,314,57,22,1,6,245,141,7,2,0,12,0,0,14,STAGE_NOT_CONFIRMED:12; LICENSE_NO_DERIVATIVE_OR_EVIDENCE_INSUFFICIENT:2
 C06,金毛狗,150,0,150,104,23,23,0,1,0,149,1,0,0,0,0,0,0,
-C07,红象草,147,0,147,103,22,22,1,6,6,137,10,0,3,0,12,0,15,NOT_TARGET_STAGE:9; duplicate_non_representative:3; STAGE_UNCERTAIN:3
-C08,百合,154,0,149,108,23,23,1,30,1,123,31,0,1,0,7,0,8,NOT_TARGET_STAGE:5; STAGE_UNCERTAIN:2; duplicate_non_representative:1
+C07,红象草,147,0,147,103,22,22,1,6,3,137,7,0,3,0,12,0,15,NOT_TARGET_STAGE:9; duplicate_non_representative:3; STAGE_UNCERTAIN:3
+C08,百合,154,0,149,108,23,23,1,30,0,123,31,0,1,0,7,0,8,NOT_TARGET_STAGE:5; STAGE_UNCERTAIN:2; duplicate_non_representative:1
 C09,紫苏,152,6,146,105,24,23,15,8,0,129,23,4,0,0,6,0,10,LICENSE_NO_DERIVATIVE_OR_EVIDENCE_INSUFFICIENT:4; STAGE_UNCERTAIN:4; NOT_TARGET_STAGE:2
-C10,薄荷,139,0,139,99,21,19,16,24,0,99,40,11,0,0,44,0,55,NOT_TARGET_STAGE:15; INVALID_IMAGE:12; LICENSE_NO_DERIVATIVE_OR_EVIDENCE_INSUFFICIENT:11; STAGE_UNCERTAIN:9; SPECIES_UNCERTAIN:8
+C10,薄荷,134,0,134,96,21,17,16,19,0,99,35,16,0,0,44,0,60,NOT_TARGET_STAGE:15; INVALID_IMAGE:12; LICENSE_NO_DERIVATIVE_OR_EVIDENCE_INSUFFICIENT:11; STAGE_UNCERTAIN:9; SPECIES_UNCERTAIN:8; EXCLUDED_LICENSE_UNVERIFIED_V1.0.1:5

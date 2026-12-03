@@ -1,18 +1,18 @@
 {
- "images": 1579,
- "direct_commercial": 139,
+ "images": 1574,
+ "direct_commercial": 134,
  "sharealike": 249,
  "noncommercial": 1191,
  "by_redistribution": {
+  "YES": 134,
   "YES_NONCOMMERCIAL": 1178,
-  "YES_SHAREALIKE": 249,
-  "YES": 139,
-  "YES_NONCOMMERCIAL_SHAREALIKE": 13
+  "YES_NONCOMMERCIAL_SHAREALIKE": 13,
+  "YES_SHAREALIKE": 249
  },
  "by_license": {
   "CC_BY_NC_4_0": 1178,
   "CC_BY_SA_4_0": 249,
-  "CC_BY_4_0": 91,
+  "CC_BY_4_0": 86,
   "CC0_1_0": 48,
   "CC_BY_NC_SA_4_0": 13
  }

@@ -21,8 +21,8 @@ import io
 import sys
 import zipfile
 
-EXPECTED_SHA256 = "926c6a66da4802f73036c95a46a6e52d8229603f2d5f97e8a938aa5f1414afce"
-EXPECTED_IMAGES = 1579
+EXPECTED_SHA256 = "e18b1af4b257f938e94d0e55fb8017d553b0372b2becb260db4ffe4ad3a0623a"
+EXPECTED_IMAGES = 1574
 IMAGE_EXT = (".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp")
 
 
